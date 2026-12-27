@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raj Pathak | Web, Data &amp; Video Freelancer</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Three.js Import Map (Works directly on GitHub Pages with no setup) -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!-- Fixed Interactive 3D Background -->
+  <canvas id="bg-3d"></canvas>
+
+  <!-- Top Navigation -->
+  <header class="navbar">
+    <div class="logo">RAJ<span class="dot">.</span>DEV</div>
+    <nav>
+      <button class="nav-link active" data-slide="0">Home</button>
+      <button class="nav-link" data-slide="1">Skills</button>
+      <button class="nav-link" data-slide="2">Work</button>
+      <button class="nav-link" data-slide="3">Hire Me</button>
+    </nav>
+  </header>
+
+  <!-- Right-Side Slide Indicator Dots -->
+  <div class="slide-dots" aria-label="Slide Navigation">
+    <button class="dot-btn active" data-slide="0" title="Home"></button>
+    <button class="dot-btn" data-slide="1" title="About &amp; Skills"></button>
+    <button class="dot-btn" data-slide="2" title="Services &amp; Work"></button>
+    <button class="dot-btn" data-slide="3" title="Hire Me"></button>
+  </div>
+
+  <!-- Full-Screen Animated Slides -->
+  <main class="slides-viewport">
+    <div class="slides-track" id="slides-track">
+
+      <!-- SLIDE 1: 3D HERO + ANIMATED DOTTED NAME -->
+      <section class="slide active" data-index="0">
+        <div class="hero-content">
+          <p class="eyebrow animate-item">11TH GRADE STUDENT • ASPIRING FREELANCER</p>
+
+          <!-- Interactive Dotted Text Canvas ("RAJ PATHAK") -->
+          <div class="dotted-text-wrapper animate-item">
+            <canvas id="dotted-text-canvas"></canvas>
+          </div>
+
+          <p class="hero-subtitle animate-item">
+            I build modern websites, organize &amp; analyze complex data, and craft engaging videos. Move your cursor over my name or scroll down to explore.
+          </p>
+
+          <div class="hero-actions animate-item">
+            <button class="btn-primary" data-go-slide="2">Explore My Work</button>
+            <button class="btn-secondary" data-go-slide="1">My Skills ↓</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2: ABOUT & 4 CORE SKILLS -->
+      <section class="slide" data-index="1">
+        <div class="content-box right-aligned">
+          <h2 class="dot-heading animate-item">ABOUT &amp; SKILLS</h2>
+          <p class="section-desc animate-item">
+            I'm <strong>Raj Pathak</strong>, an 11th-grade student turning passion into professional freelance solutions. I blend code, data precision, and visual storytelling.
+          </p>
+
+          <div class="skills-grid animate-item">
+            <div class="skill-card">
+              <span class="skill-num">01</span>
+              <h3>Website Creation</h3>
+              <p>Fast, responsive, modern websites designed to make your brand stand out online.</p>
+            </div>
+            <div class="skill-card">
+              <span class="skill-num">02</span>
+              <h3>Data Management</h3>
+              <p>Clean, structured, and well-organized databases, spreadsheets, and workflows.</p>
+            </div>
+            <div class="skill-card">
+              <span class="skill-num">03</span>
+              <h3>Data Analysis</h3>
+              <p>Turning raw numbers into clear visual insights, reports, and smart decisions.</p>
+            </div>
+            <div class="skill-card">
+              <span class="skill-num">04</span>
+              <h3>Video Creation &amp; Editing</h3>
+              <p>High-retention edits, smooth transitions, and impactful visual storytelling.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3: FREELANCE SHOWCASE / WORK -->
+      <section class="slide" data-index="2">
+        <div class="content-box centered">
+          <h2 class="dot-heading animate-item">MY WORK</h2>
+          <p class="section-desc animate-item">
+            Here is how I help clients and businesses grow across web, data, and video.
+          </p>
+
+          <div class="projects-grid animate-item">
+            <article class="project-card">
+              <span class="tag">Web Development</span>
+              <h3>Custom Business &amp; Portfolio Sites</h3>
+              <p>Interactive, mobile-friendly websites with 3D visuals and smooth animations built from scratch.</p>
+              <!-- Replace # with your GitHub project link -->
+              <a href="https://github.com" target="_blank" rel="noreferrer">View Code on GitHub →</a>
+            </article>
+
+            <article class="project-card">
+              <span class="tag">Data Management &amp; Analysis</span>
+              <h3>Data Cleaning &amp; Insights Dashboard</h3>
+              <p>Automated spreadsheet organization, error-free data pipelines, and clear analytical summaries.</p>
+              <!-- Replace # with your GitHub / Portfolio link -->
+              <a href="https://github.com" target="_blank" rel="noreferrer">See Data Sample →</a>
+            </article>
+
+            <article class="project-card">
+              <span class="tag">Video Creation &amp; Editing</span>
+              <h3>Reels, YouTube &amp; Promo Edits</h3>
+              <p>Dynamic pacing, color grading, motion captions, and clean audio sync tailored for engagement.</p>
+              <!-- Replace # with your YouTube / Google Drive reel link -->
+              <a href="https://youtube.com" target="_blank" rel="noreferrer">Watch Showreel →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 4: HIRE ME / CONTACT -->
+      <section class="slide" data-index="3">
+        <div class="content-box centered">
+          <h2 class="dot-heading animate-item">HIRE ME</h2>
+          <p class="section-desc animate-item">
+            Need a website, organized data insights, or a crisp video edit? I'm available for freelance projects!
+          </p>
+          <div class="contact-links animate-item">
+            <!-- Replace with your real email and social links -->
+            <a href="mailto:rajpathak@example.com" class="btn-primary">Email Raj</a>
+            <a href="https://github.com" target="_blank" rel="noreferrer" class="btn-secondary">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="btn-secondary">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
